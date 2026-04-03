@@ -1,0 +1,152 @@
+[
+  {
+    "text": "How often do you take a moment to think about things you are thankful for?",
+    "options": [
+      ["Every day", 0],
+      ["Several times a week", 1],
+      ["Once a week", 2],
+      ["Rarely", 3],
+      ["Never", 4]
+    ]
+  },
+  {
+    "text": "Does expressing gratitude improve your mood during difficult days?",
+    "options": [
+      ["Strongly improves", 0],
+      ["Somewhat improves", 1],
+      ["Neutral", 2],
+      ["Rarely helps", 3],
+      ["No effect at all", 4]
+    ]
+  },
+  {
+    "text": "How often do you acknowledge small everyday pleasures (a warm drink, sunshine, a kind word)?",
+    "options": [
+      ["Very often", 0],
+      ["Often", 1],
+      ["Sometimes", 2],
+      ["Rarely", 3],
+      ["Never", 4]
+    ]
+  },
+  {
+    "text": "Do you keep a gratitude journal or write down things you appreciate?",
+    "options": [
+      ["Daily", 0],
+      ["Several times a week", 1],
+      ["Occasionally", 2],
+      ["Rarely", 3],
+      ["Never", 4]
+    ]
+  },
+  {
+    "text": "How often do you sincerely thank other people for their help or kindness?",
+    "options": [
+      ["Always", 0],
+      ["Often", 1],
+      ["Sometimes", 2],
+      ["Rarely", 3],
+      ["Almost never", 4]
+    ]
+  },
+  {
+    "text": "When you wake up in the morning, how often do you feel thankful for the new day?",
+    "options": [
+      ["Almost every morning", 0],
+      ["Most mornings", 1],
+      ["Some mornings", 2],
+      ["Rarely", 3],
+      ["Never", 4]
+    ]
+  },
+  {
+    "text": "When something goes right for you, how often do you pause to feel grateful for it?",
+    "options": [
+      ["Always", 0],
+      ["Often", 1],
+      ["Sometimes", 2],
+      ["Rarely", 3],
+      ["Never", 4]
+    ]
+  },
+  {
+    "text": "How often do you feel a genuine sense of appreciation for the people in your life?",
+    "options": [
+      ["Very often", 0],
+      ["Often", 1],
+      ["Occasionally", 2],
+      ["Rarely", 3],
+      ["Almost never", 4]
+    ]
+  },
+  {
+    "text": "When facing a setback, how quickly can you find something to still be grateful for?",
+    "options": [
+      ["Very quickly", 0],
+      ["Fairly quickly", 1],
+      ["With some effort", 2],
+      ["With a lot of effort", 3],
+      ["I cannot find anything", 4]
+    ]
+  },
+  {
+    "text": "How often do you reflect on your personal growth and feel grateful for your progress?",
+    "options": [
+      ["Daily", 0],
+      ["Weekly", 1],
+      ["Monthly", 2],
+      ["Rarely", 3],
+      ["Never", 4]
+    ]
+  },
+  {
+    "text": "Do you believe that regularly practising gratitude has a positive effect on your mood?",
+    "options": [
+      ["Strongly agree", 0],
+      ["Agree", 1],
+      ["Neutral", 2],
+      ["Disagree", 3],
+      ["Strongly disagree", 4]
+    ]
+  },
+  {
+    "text": "How often do you share something positive or uplifting with the people close to you?",
+    "options": [
+      ["Very often", 0],
+      ["Often", 1],
+      ["Sometimes", 2],
+      ["Rarely", 3],
+      ["Never", 4]
+    ]
+  },
+  {
+    "text": "How often do you remind yourself of things that went well when you are feeling low?",
+    "options": [
+      ["Always", 0],
+      ["Often", 1],
+      ["Sometimes", 2],
+      ["Rarely", 3],
+      ["Never", 4]
+    ]
+  },
+  {
+    "text": "How often do you feel a sense of abundance (having enough) rather than lack in your life?",
+    "options": [
+      ["Very often", 0],
+      ["Often", 1],
+      ["Occasionally", 2],
+      ["Rarely", 3],
+      ["Almost never", 4]
+    ]
+  },
+  {
+    "text": "How optimistic do you generally feel about what tomorrow will bring?",
+    "options": [
+      ["Very optimistic", 0],
+      ["Optimistic", 1],
+      ["Neutral", 2],
+      ["Pessimistic", 3],
+      ["Very pessimistic", 4]
+    ]
+  }
+]
